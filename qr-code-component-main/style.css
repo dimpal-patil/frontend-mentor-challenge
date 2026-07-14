@@ -13,6 +13,7 @@ body {
     min-height: 100vh;
     font-family: Arial, sans-serif;
     gap:20px;
+    padding:24px;
 }
 
 .card {
