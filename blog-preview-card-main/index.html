@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
 
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel ="stylesheet" href="style.css">
   <title>Frontend Mentor | Blog preview card</title>
 
@@ -16,24 +18,26 @@
 </head>
 <body>
 
-  <div class ="card">
-    <img src="assets/images/illustration-article.svg">
-      <div class="content">
-        Learning
+  <div class="d-flex justify-content-center flex-column align-items-center gap-3 min-vh-100">
+    <div class="card p-4 rounded shadow" style="width: 320px;">
+    <img src="assets/images/illustration-article.svg" class="img-fluid rounded">
+        <span class="content d-inline-block mt-3 py-2 fw-bold rounded">
+          Learning
+        </span>
+
+        <p class="date mt-3 ">Published 21 Dec 2023</p>
+        <h2 class="mt-4">HTML & CSS foundations</h2>
+
+          <p class="description mt-3 lh-base">
+          These languages are the backbone of every website, defining structure,
+          content, and presentation.
+          </p>
+          <div class="d-flex flex-row fw-bold align-items-center gap-3 mt-3 fs-6">
+            <img src = "assets/images/image-avatar.webp">
+            Greg Hooper
+          </div>  
+        
       </div>
-
-      <p class="date">Published 21 Dec 2023</p>
-
-      <h2>HTML & CSS foundations</h2>
-
-      <p class="description">
-      These languages are the backbone of every website, defining structure,
-      content, and presentation.
-    </p>
-      <div class="profile">
-        <img src = "assets/images/image-avatar.webp">
-        Greg Hooper
-      </div>  
 
   </div>
   <footer class="attribution">
